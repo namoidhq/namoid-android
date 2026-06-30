@@ -24,7 +24,7 @@ small team.
 
 This is an Android library (Kotlin, Gradle), currently in early development. Build and test instructions will
 be added alongside the initial code; see [docs.namoid.in](https://docs.namoid.in)
-for integration guides in the meantime. Publishing is done via manual-dispatch,
+for integration guides in the meantime. When publishing is introduced, we plan to use manual-dispatch,
 tokenless OIDC — never commit registry tokens or other secrets.
 
 ## Code of Conduct
