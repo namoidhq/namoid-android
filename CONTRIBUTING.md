@@ -22,7 +22,7 @@ small team.
 
 ## Local development
 
-This is a Android library (Kotlin, Gradle), currently in early development. Build and test instructions will
+This is an Android library (Kotlin, Gradle), currently in early development. Build and test instructions will
 be added alongside the initial code; see [docs.namoid.in](https://docs.namoid.in)
 for integration guides in the meantime. Publishing is done via manual-dispatch,
 tokenless OIDC — never commit registry tokens or other secrets.
