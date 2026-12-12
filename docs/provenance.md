@@ -16,6 +16,7 @@ to this repository. Historical backend validation results remain in
 device or production qualification.
 
 This repository is now the sole maintained Android source. The backend repository
-retains the authentication engine, migrations, protocol/security tests and the
-staged JavaScript/Python integration helpers. Do not reintroduce a second Android
+retains the authentication engine, migrations, protocol/security tests. JavaScript/Next.js helpers now live in
+`namoidhq/namoid-js/packages/native-web`, and Python helpers in the existing
+`namoidhq/namoid-python` SDK as `namoid.dpop`. Do not reintroduce a second Android
 source copy under `idp/sdks`.

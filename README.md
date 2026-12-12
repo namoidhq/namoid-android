@@ -87,9 +87,11 @@ renewal/logout and destination-bound TWA authorization.
 
 The backend interaction protocol, migrations and feature gates remain in
 [`PolyMindsLabs/idp`](https://github.com/PolyMindsLabs/idp/blob/main/docs/architecture/android-authentication.md).
-JavaScript/Next.js and Python helpers remain separate SDK work; their staged
-implementations currently live in `idp/sdks/web` and `idp/sdks/python`. They have not
-been moved into this Android repository or published by this extraction.
+JavaScript/Next.js handoff helpers are maintained as the private development package
+[`@namoidhq/native-web`](https://github.com/namoidhq/namoid-js/tree/main/packages/native-web).
+Python request-proof validation is the unreleased `namoid.dpop` module in
+[`namoidhq/namoid-python`](https://github.com/namoidhq/namoid-python). Neither was
+published by repository extraction; follow their development integration instructions.
 
 ## Before a supported release
 

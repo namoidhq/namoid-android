@@ -74,7 +74,8 @@ Native and web clients identify the same Instance-owned user through `(iss, sub)
 Do not link accounts across Instances by phone number. This flow does not create
 a general issuer SSO cookie or a portable browser-login token.
 
-The staged web BFF implementation is currently in `idp/sdks/web`; it requires the
+The web BFF implementation is the private `packages/native-web` development package
+in `namoidhq/namoid-js`; it requires the
 customer's atomic transaction store, existing token verification/session services,
 account-switch UI and cleanup job. It is not a turnkey hosted BFF service.
 
