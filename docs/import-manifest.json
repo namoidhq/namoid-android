@@ -1,0 +1,28 @@
+{
+  "source_commit": "ceefff29",
+  "files": {
+    "README.md": "1cfcb465589b232bea43c4cd38c01d3371fd5372ebe5deb0c2869cee2c3f781c",
+    "build.gradle.kts": "3a8651586eee2f4e548449d7c598d19aa251086b9f1ca421c9222bc001c072a8",
+    "gradle.properties": "d615b360b8f95f3d11d77f27c864ff245c71081f3775837c88a5e0b4e8169857",
+    "gradle/wrapper/gradle-wrapper.jar": "2db75c40782f5e8ba1fc278a5574bab070adccb2d21ca5a6e5ed840888448046",
+    "gradle/wrapper/gradle-wrapper.properties": "d7010368a34c1c06df2bae1a85d8b24c39b2499c74ac892fc7e66d005dbd7b8a",
+    "gradlew": "a3648413b47ef77af21d5ebc36c687c7d103aaef3e17f33de7d4f080a6f300a3",
+    "gradlew.bat": "57931b17dd228e5c24dac90e815d0bf82477e831a4618dfab4136f5446b42a9f",
+    "sample-native/build.gradle.kts": "76be6018c0edae9632b90478c9af632efe6cc5bb5941dd1f8968aea52b1aff50",
+    "sample-native/src/main/AndroidManifest.xml": "7188e637e8735fc6973d64a99d8cb71ebbb2f64bb6799036adbde360f33b4487",
+    "sample-native/src/main/java/in/namoid/sample/MainActivity.kt": "d9180fcfb850f9440e5b186cbdd5dc045b75da5eafa4edf9295d07e2c9c6f9ac",
+    "sample-twa/build.gradle.kts": "7c15bc68ac40c0827a3d5fc0e658f4caa1c1eef5054c491807b7a0f176616955",
+    "sample-twa/src/main/AndroidManifest.xml": "3d3bc28b14d5f3f4e0c9de54564fb35199a61a7b6edec341cc93254883853e52",
+    "sample-twa/src/main/java/in/namoid/twa/MainActivity.kt": "fd37b39a992ebbb3552f28f0151e52cf7c9ca450c66458d22489bf6ee8749762",
+    "sdk/build.gradle.kts": "335017e72ae943ef0ba0464a33c575e61f4693d123ac634a9977fc91b40376aa",
+    "sdk/src/main/AndroidManifest.xml": "881607650bc822b1d681c215be78ddd8d3938a4f4353254c5593a95c820a59c1",
+    "sdk/src/main/java/in/namoid/android/Crypto.kt": "c200478961a77012c3f96bc128ff692fc1ca13fba76902e3fcc89d007c1e8173",
+    "sdk/src/main/java/in/namoid/android/NamoId.kt": "a9b98ae5a2936413ae797a10606a19381c990b7c080ae097d259ce57616fe0bf",
+    "sdk/src/main/java/in/namoid/android/PlatformAdapters.kt": "d987fbae280e94ca78f167ac6ed3ec51118010e4a335e6fc04c5c9ddc38f028f",
+    "sdk/src/main/java/in/namoid/android/TwaHandoff.kt": "9952fbe2bf1256ece70c2dbed509a6fb6bf0e675014998663baf7f1d1b46e63c",
+    "settings.gradle.kts": "907ed10f9012ab3fa2741ed17a41789e199a7e949a415da2d9dc5a0619db9926",
+    "ui/build.gradle.kts": "db28a6e75b1ed9e76d8233bd3ac5fc97c2b771e26677a7f163332ec3062f7a5d",
+    "ui/src/main/AndroidManifest.xml": "571f2735faf5e857752ee057ac8ef63425576a721616c60b86ee5d4c0a2d682f",
+    "ui/src/main/java/in/namoid/android/ui/AuthenticationView.kt": "05b680ce27a2d81237e3de3acbbf921a67960c323e725adf47076686936c8829"
+  }
+}

@@ -22,10 +22,19 @@ small team.
 
 ## Local development
 
-This is an Android library (Kotlin, Gradle), currently in early development. Build and test instructions will
-be added alongside the initial code; see [docs.namoid.in](https://docs.namoid.in)
-for integration guides in the meantime. When publishing is introduced, we plan to use manual-dispatch,
-tokenless OIDC — never commit registry tokens or other secrets.
+Use JDK 17, Android SDK Platform 36 and Build Tools 35.0.0. Run
+`./scripts/check.sh` from the repository root to build the libraries/samples, run
+lint and execute available JVM tests. See [README](README.md) for environment setup
+and [integration](docs/integration.md) for public sample launch configuration.
+
+Keep production credentials, service-account JSON, signing keys and local SDK paths
+out of commits. Samples must use public configuration and real server policy.
+Changes to refresh, DPoP, Integrity or TWA messaging need relevant protocol/security
+coverage and real-device qualification before a production release.
+
+Publishing is not configured. Follow [release gates](docs/release-checklist.md)
+before introducing a protected manual release workflow. CI has read-only GitHub
+permissions and no production AWS, signing or registry authority.
 
 ## Code of Conduct
 
